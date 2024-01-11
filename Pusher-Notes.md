@@ -1,0 +1,1 @@
+You cannot update the pusher session while the status is loading.
